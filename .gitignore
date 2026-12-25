@@ -1,0 +1,19 @@
+# Ảnh cá nhân và ảnh chung: chỉ để trên máy, không đưa lên mạng
+images/
+photos/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+
+# Mã mời, mã chủ cây và file cài kho ảnh
+cai-dat-cay-chung/
+*.sql
+HUONG-DAN-CAY-CHUNG.txt
+.env*
+
+# Nội dung bí mật bản đọc được và chìa mở
+bi-mat*
+noi-dung-bi-mat/
+chia.txt
